@@ -1,2 +1,2 @@
-[[/images/Screenshot 2025-02-13 at 6.33.26 PM.png]]
-[[/images/Screenshot 2025-02-13 at 6.32.38 PM.png]]
+[[https://github.com/cmput301-w25/project-unemployedcoders.wiki.git/images/image1.png]]
+[[https://github.com/cmput301-w25/project-unemployedcoders.wiki.git/images/image2.png]]
