@@ -1,1 +1,1 @@
-[Storyboard Sequence.pdf](https://github.com/user-attachments/files/18802872/Storyboard.Sequence.pdf)
+https://cdn.discordapp.com/attachments/1329684773173465192/1340010217164771438/storybaord.png?ex=67b0cd43&is=67af7bc3&hm=7ba67beb6919ec75ee9a9da5b12a3efe28b42cacdbcf83e5856d996b2c5b1ddd&
