@@ -1,2 +1,2 @@
-<img src="./Images/Image1.jpg">
-<img src="./Images/Image2.jpg">
+[[https://github.com/cmput301-w25/project-unemployedcoders.git./images/Image2.jpg]]
+[[https://github.com/cmput301-w25/project-unemployedcoders.git./images/Image1.jpg]]
