@@ -1,2 +1,2 @@
-<img src="./Images/image1.png",alt="Image1">
-<img src="./Images/image2.png",alt="Image2">
+<img src="./Images/Image1.png",alt="Image1">
+<img src="./Images/Image2.png",alt="Image2">
