@@ -7,7 +7,7 @@ PDF for better view: [Storyboard Sequence.pdf](https://github.com/user-attachmen
 
 # UI Mockups
 
-![UI_Mockup](https://github.com/user-attachments/assets/7723af7f-2a51-4ae)
+![UI_Mockup](https://github.com/user-attachments/assets/c788da06-7071-417e-914a-827aa2dd7cc3)
 
-PDF for better view: [UI_Mockup.pdf](https://github.com/user-attachments/files/18804590/UI_Mockup.1.pdf)
+PDF for better view: [UI_Mockup.pdf](https://github.com/user-attachments/files/19116520/UI_Mockup.pdf)
 
