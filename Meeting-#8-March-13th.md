@@ -17,6 +17,7 @@ US 06.04.01
 Saksham
 US 05.01.01
 US 05.02.02
+Make mood events/ histories store owning user's uid
 
 Uday
 US 03.01.01
@@ -33,11 +34,10 @@ Shubham
 US 06.01.01
 US 05.07.01 
 US 05.07.02
+Share firebase access with everyone
 
 Other notes:
 - Change logo typo
 - Change username to email on login page
 - Fix toast testing - replace toasts with snackbars
 - Homepage needs to display username
-- Share firebase access with everyone (Shubham)
-- Make mood events/ histories store owning user's uid (Luke)
