@@ -1,9 +1,9 @@
 Here, you can preview and download our UI Mockups and Storyboard Sequences.
 
 # Storyboard Sequences
-![storybaord](https://github.com/user-attachments/assets/727871e9-c6d3-42a7-82d0-8bf1cdd6bd53)
+![storybaord](https://github.com/user-attachments/assets/b27e52e4-3804-47ec-9850-883809c8b8d0)
 
-PDF for better view: [Storyboard Sequence.pdf](https://github.com/user-attachments/files/19540875/storybaord.drawio-2-3.pdf)
+PDF for better view: [Storyboard Sequence.pdf](https://github.com/user-attachments/files/19541030/storybaord.drawio-2-2.pdf)
 
 # UI Mockups
 <img width="648" alt="Screenshot 2025-03-07 at 1 12 03 PM" src="https://github.com/user-attachments/assets/8af081b9-78cc-47de-8310-07880b134d70" />
